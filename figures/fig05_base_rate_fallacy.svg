@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="800" height="430" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Base-Rate Neglect: Why a "99% Accurate" Test Can Be Wrong Half the Time</text>
+  <text x="24" y="48" class="subtitle">Screening 1,000 people for a rare 1% condition (99% sensitivity, 99% specificity — exact math verified in code/logic_lab.py).</text>
+  <rect x="230" y="66" width="340" height="38" rx="6" fill="#0f172a"/>
+  <text x="400" y="83" class="hdr" text-anchor="middle">POPULATION SCREENED: 1,000 PEOPLE</text>
+  <text x="400" y="97" class="sm" text-anchor="middle" style="fill:#e2e8f0">Base Rate (Prevalence) = 1.0%</text>
+  <path d="M 320 104 L 320 124 L 200 124 L 200 138" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <path d="M 480 104 L 480 124 L 600 124 L 600 138" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="40" y="144" width="320" height="96" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="40" y="144" width="320" height="24" rx="6" fill="#dc2626"/>
+  <rect x="40" y="163" width="320" height="5" fill="#dc2626"/>
+  <text x="50" y="160" class="hdr">TRULY AFFECTED: 10 people (1%)</text>
+  <text x="50" y="184" class="body" text-anchor="start">Test sensitivity = 99% (catches almost all):</text>
+  <text x="50" y="199" class="body" text-anchor="start">  -&gt; Positive test (True Positive):   9.9  (~10)</text>
+  <text x="50" y="214" class="body" text-anchor="start">  -&gt; Negative test (False Negative):  0.1  (~0)</text>
+  <rect x="440" y="144" width="320" height="96" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="440" y="144" width="320" height="24" rx="6" fill="#2563eb"/>
+  <rect x="440" y="163" width="320" height="5" fill="#2563eb"/>
+  <text x="450" y="160" class="hdr">TRULY UNAFFECTED: 990 people (99%)</text>
+  <text x="450" y="184" class="body" text-anchor="start">Test false-alarm rate = 1% (99% specificity):</text>
+  <text x="450" y="199" class="body" text-anchor="start">  -&gt; Positive test (False Positive):   9.9  (~10)</text>
+  <text x="450" y="214" class="body" text-anchor="start">  -&gt; Negative test (True Negative):  980.1 (~980)</text>
+  <path d="M 200 240 L 200 272 L 296 272" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <path d="M 600 240 L 600 272 L 504 272" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <text x="190" y="264" class="sm" text-anchor="end" font-weight="700" fill="#dc2626">9.9 True Positives</text>
+  <text x="610" y="264" class="sm" text-anchor="start" font-weight="700" fill="#d97706">9.9 False Positives</text>
+  <rect x="302" y="252" width="196" height="40" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="400" y="269" class="lbl" text-anchor="middle">ALL POSITIVE TESTS: 19.8</text>
+  <text x="400" y="284" class="sm" text-anchor="middle">(~20 people receive a positive result)</text>
+  <line x1="400" y1="292" x2="400" y2="314" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <rect x="80" y="320" width="320" height="34" rx="4" fill="#16a34a"/>
+  <text x="240" y="341" class="hdr" text-anchor="middle">9.9 TRUE POSITIVES (50.0%)</text>
+  <rect x="400" y="320" width="320" height="34" rx="4" fill="#d97706"/>
+  <text x="560" y="341" class="hdr" text-anchor="middle">9.9 FALSE POSITIVES (50.0%)</text>
+  <rect x="40" y="368" width="720" height="46" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="400" y="387" class="lbl" text-anchor="middle">P(Affected | Positive Test) = 9.9 / (9.9 + 9.9) = 50.0%  (In 10,000 people: 99 true vs. 99 false positives)</text>
+  <text x="400" y="404" class="sm" text-anchor="middle">Never confuse P(Positive | Affected) = 99% with P(Affected | Positive) = 50%. Always ask for the base rate.</text>
+</svg>

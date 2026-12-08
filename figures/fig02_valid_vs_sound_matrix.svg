@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="410" viewBox="0 0 780 410" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="780" height="410" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Validity vs. Soundness: Structure and Truth Are Independent</text>
+  <text x="24" y="48" class="subtitle">Validity checks whether the conclusion follows from the premises; soundness requires valid form AND true premises.</text>
+  <rect x="150" y="68" width="296" height="28" rx="5" fill="#2563eb"/>
+  <text x="298" y="86" class="hdr" text-anchor="middle">VALID STRUCTURE (No Logical Leak)</text>
+  <rect x="460" y="68" width="296" height="28" rx="5" fill="#dc2626"/>
+  <text x="608" y="86" class="hdr" text-anchor="middle">INVALID STRUCTURE (Logical Leak)</text>
+  <rect x="24" y="106" width="114" height="132" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="81" y="162" class="lbl" text-anchor="middle" fill="#16a34a">ALL PREMISES</text>
+  <text x="81" y="178" class="lbl" text-anchor="middle" fill="#16a34a">ARE TRUE</text>
+  <rect x="24" y="250" width="114" height="132" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="81" y="304" class="lbl" text-anchor="middle" fill="#dc2626">AT LEAST ONE</text>
+  <text x="81" y="320" class="lbl" text-anchor="middle" fill="#dc2626">FALSE PREMISE</text>
+  <rect x="150" y="106" width="296" height="132" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="150" y="106" width="296" height="24" rx="6" fill="#16a34a"/>
+  <rect x="150" y="125" width="296" height="5" fill="#16a34a"/>
+  <text x="160" y="122" class="hdr">SOUND ARGUMENT (Gold Standard)</text>
+  <text x="160" y="146" class="body" text-anchor="start">Conclusion is GUARANTEED true.</text>
+  <text x="160" y="161" class="body" text-anchor="start">P1: All HTTP 5xx codes signal server errors.</text>
+  <text x="160" y="176" class="body" text-anchor="start">P2: Our API returned HTTP 503.</text>
+  <text x="160" y="191" class="body" text-anchor="start">C:  Therefore, a server error occurred.</text>
+  <text x="160" y="206" class="body" text-anchor="start">Status: Valid form + true inputs.</text>
+  <rect x="460" y="106" width="296" height="132" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="460" y="106" width="296" height="24" rx="6" fill="#dc2626"/>
+  <rect x="460" y="125" width="296" height="5" fill="#dc2626"/>
+  <text x="470" y="122" class="hdr">UNSOUND (Invalid Despite True Facts)</text>
+  <text x="470" y="146" class="body" text-anchor="start">True premises do NOT fix broken logic.</text>
+  <text x="470" y="161" class="body" text-anchor="start">P1: If the server crashed, health check fails.</text>
+  <text x="470" y="176" class="body" text-anchor="start">P2: Health check failed.</text>
+  <text x="470" y="191" class="body" text-anchor="start">C:  Therefore, the server crashed. (Maybe DNS!)</text>
+  <text x="470" y="206" class="body" text-anchor="start">Status: Affirming the Consequent.</text>
+  <rect x="150" y="250" width="296" height="132" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="150" y="250" width="296" height="24" rx="6" fill="#d97706"/>
+  <rect x="150" y="269" width="296" height="5" fill="#d97706"/>
+  <text x="160" y="266" class="hdr">VALID, BUT UNSOUND (Garbage In)</text>
+  <text x="160" y="290" class="body" text-anchor="start">Logic is airtight, but starting claim is false.</text>
+  <text x="160" y="305" class="body" text-anchor="start">P1: Every open-source repo is bug-free.</text>
+  <text x="160" y="320" class="body" text-anchor="start">P2: SQLite is an open-source repo.</text>
+  <text x="160" y="335" class="body" text-anchor="start">C:  Therefore, SQLite is bug-free.</text>
+  <text x="160" y="350" class="body" text-anchor="start">Status: Challenge Premise 1, not the math.</text>
+  <rect x="460" y="250" width="296" height="132" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="460" y="250" width="296" height="24" rx="6" fill="#475569"/>
+  <rect x="460" y="269" width="296" height="5" fill="#475569"/>
+  <text x="470" y="266" class="hdr">INVALID &amp; UNSOUND (Double Failure)</text>
+  <text x="470" y="290" class="body" text-anchor="start">Broken structure AND false inputs.</text>
+  <text x="470" y="305" class="body" text-anchor="start">P1: All fast languages require manual memory.</text>
+  <text x="470" y="320" class="body" text-anchor="start">P2: Python does not require manual memory.</text>
+  <text x="470" y="335" class="body" text-anchor="start">C:  Therefore, Python cannot call C libraries.</text>
+  <text x="470" y="350" class="body" text-anchor="start">Status: Reject both premises and form.</text>
+</svg>

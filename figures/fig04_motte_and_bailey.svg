@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="405" viewBox="0 0 800 405" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="800" height="405" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">The Motte-and-Bailey Shell Game (and How to Pin It Down)</text>
+  <text x="24" y="48" class="subtitle">Speakers enjoy the bold Bailey claim while unchallenged, then retreat to the boring Motte whenever pressed.</text>
+  <path d="M 28 286 Q 168 218 308 286 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="58" y="110" width="220" height="148" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <rect x="58" y="100" width="28" height="12" fill="#16a34a"/>
+  <rect x="106" y="100" width="28" height="12" fill="#16a34a"/>
+  <rect x="154" y="100" width="28" height="12" fill="#16a34a"/>
+  <rect x="202" y="100" width="28" height="12" fill="#16a34a"/>
+  <rect x="250" y="100" width="28" height="12" fill="#16a34a"/>
+  <text x="168" y="132" class="lbl" text-anchor="middle" fill="#16a34a">THE MOTTE (Safe Truism)</text>
+  <text x="72" y="152" class="body" text-anchor="start">Easy to defend, almost trivial:</text>
+  <text x="72" y="168" class="body" text-anchor="start">"All I am saying is that we</text>
+  <text x="72" y="184" class="body" text-anchor="start">should verify our metrics</text>
+  <text x="72" y="200" class="body" text-anchor="start">before making big bets."</text>
+  <text x="72" y="216" class="body" text-anchor="start"></text>
+  <text x="72" y="232" class="body" text-anchor="start">Status: Nobody disagrees.</text>
+  <rect x="444" y="110" width="320" height="168" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,4"/>
+  <text x="604" y="134" class="lbl" text-anchor="middle" fill="#dc2626">THE BAILEY (Bold, Controversial Claim)</text>
+  <text x="462" y="156" class="body" text-anchor="start">Valuable rhetorically, weak under scrutiny:</text>
+  <text x="462" y="172" class="body" text-anchor="start">"Our analytics dashboards are completely</text>
+  <text x="462" y="188" class="body" text-anchor="start">worthless, and product telemetry never</text>
+  <text x="462" y="204" class="body" text-anchor="start">predicts what users actually want!"</text>
+  <text x="462" y="220" class="body" text-anchor="start"></text>
+  <text x="462" y="236" class="body" text-anchor="start">Status: Broad, dramatic, unverified.</text>
+  <path d="M 442 152 C 392 126, 322 126, 276 152" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrowRed)"/>
+  <rect x="288" y="96" width="136" height="32" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1"/>
+  <text x="356" y="110" class="sm" text-anchor="middle" font-weight="700" fill="#dc2626">1. Challenged!</text>
+  <text x="356" y="122" class="sm" text-anchor="middle">Retreat to Motte</text>
+  <path d="M 276 226 C 322 252, 392 252, 442 226" fill="none" stroke="#d97706" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <rect x="282" y="246" width="148" height="32" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+  <text x="356" y="260" class="sm" text-anchor="middle" font-weight="700" fill="#d97706">2. Critic backs off</text>
+  <text x="356" y="272" class="sm" text-anchor="middle">Reclaim the Bailey</text>
+  <rect x="24" y="308" width="752" height="78" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="40" y="330" class="lbl" fill="#2563eb">The Calm Counter-Move: Separate and Pin Both Claims</text>
+  <text x="40" y="348.0" class="body" text-anchor="start">1. Grant the Motte explicitly: "Totally agree we should audit data quality before making big decisions."</text>
+  <text x="40" y="363.5" class="body" text-anchor="start">2. Pin the Bailey politely:    "Just to be clear, are we dropping the earlier claim that all telemetry is worthless,</text>
+  <text x="40" y="379.0" class="body" text-anchor="start">                               or do you still want to argue that one separately?"</text>
+</svg>

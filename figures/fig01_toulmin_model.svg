@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="800" height="430" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">The Toulmin Model of Argumentation (Six Working Parts)</text>
+  <text x="24" y="48" class="subtitle">Map any real-world proposal into Grounds, Warrant, Backing, Qualifier, Claim, and Rebuttal.</text>
+  <rect x="24" y="72" width="224" height="108" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="24" y="72" width="224" height="24" rx="6" fill="#2563eb"/>
+  <rect x="24" y="91" width="224" height="5" fill="#2563eb"/>
+  <text x="34" y="88" class="hdr">1. GROUNDS (Data / Evidence)</text>
+  <text x="34" y="112" class="body" text-anchor="start">Observable facts you start from:</text>
+  <text x="34" y="127" class="body" text-anchor="start">Maplewood Corridor moves 42k</text>
+  <text x="34" y="142" class="body" text-anchor="start">daily trips; buses lose 19 min</text>
+  <text x="34" y="157" class="body" text-anchor="start">in mixed-traffic bottlenecks.</text>
+  <rect x="312" y="76" width="174" height="96" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="312" y="76" width="174" height="24" rx="6" fill="#7c3aed"/>
+  <rect x="312" y="95" width="174" height="5" fill="#7c3aed"/>
+  <text x="322" y="92" class="hdr">5. QUALIFIER</text>
+  <text x="322" y="116" class="body" text-anchor="start">Limits claim strength:</text>
+  <text x="322" y="131" class="body" text-anchor="start">"In peak rush hours,</text>
+  <text x="322" y="146" class="body" text-anchor="start">very likely cuts travel</text>
+  <text x="322" y="161" class="body" text-anchor="start">time by 25% to 35%."</text>
+  <rect x="536" y="72" width="240" height="108" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="536" y="72" width="240" height="24" rx="6" fill="#16a34a"/>
+  <rect x="536" y="91" width="240" height="5" fill="#16a34a"/>
+  <text x="546" y="88" class="hdr">2. CLAIM (Conclusion)</text>
+  <text x="546" y="112" class="body" text-anchor="start">What you want accepted:</text>
+  <text x="546" y="127" class="body" text-anchor="start">Dedicated Bus Rapid Transit</text>
+  <text x="546" y="142" class="body" text-anchor="start">lanes will deliver faster, more</text>
+  <text x="546" y="157" class="body" text-anchor="start">reliable peak commutes.</text>
+  <line x1="248" y1="122" x2="306" y2="122" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <text x="277" y="114" class="sm" text-anchor="middle" font-weight="700" fill="#2563eb">SO</text>
+  <line x1="486" y1="122" x2="530" y2="122" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <rect x="152" y="212" width="304" height="86" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="152" y="212" width="304" height="24" rx="6" fill="#d97706"/>
+  <rect x="152" y="231" width="304" height="5" fill="#d97706"/>
+  <text x="162" y="228" class="hdr">3. WARRANT (The Reasoning Bridge)</text>
+  <text x="162" y="252" class="body" text-anchor="start">Why Grounds justify Claim (often unstated):</text>
+  <text x="162" y="267" class="body" text-anchor="start">Separating transit from car traffic removes</text>
+  <text x="162" y="282" class="body" text-anchor="start">signal queuing and lane-merge delays.</text>
+  <line x1="277" y1="212" x2="277" y2="132" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowAmber)"/>
+  <text x="285" y="198" class="sm" font-weight="700" fill="#d97706">SINCE</text>
+  <rect x="152" y="326" width="304" height="82" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="152" y="326" width="304" height="24" rx="6" fill="#475569"/>
+  <rect x="152" y="345" width="304" height="5" fill="#475569"/>
+  <text x="162" y="342" class="hdr">4. BACKING (Support for the Warrant)</text>
+  <text x="162" y="366" class="body" text-anchor="start">Evidence that the Warrant itself holds up:</text>
+  <text x="162" y="381" class="body" text-anchor="start">Telemetry across 12 peer-city BRT lines</text>
+  <text x="162" y="396" class="body" text-anchor="start">shows 25% to 35% peak speed gains.</text>
+  <line x1="304" y1="326" x2="304" y2="304" stroke="#475569" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <text x="314" y="318" class="sm" font-weight="700">BECAUSE</text>
+  <rect x="502" y="220" width="274" height="118" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="502" y="220" width="274" height="24" rx="6" fill="#dc2626"/>
+  <rect x="502" y="239" width="274" height="5" fill="#dc2626"/>
+  <text x="512" y="236" class="hdr">6. REBUTTAL (Conditions of Exception)</text>
+  <text x="512" y="260" class="body" text-anchor="start">When the Claim stops holding true:</text>
+  <text x="512" y="275" class="body" text-anchor="start">Unless camera enforcement fails and</text>
+  <text x="512" y="290" class="body" text-anchor="start">trucks double-park in the bus lane,</text>
+  <text x="512" y="305" class="body" text-anchor="start">or snow clearing lags behind traffic.</text>
+  <text x="512" y="320" class="body" text-anchor="start">Naming limits early builds trust.</text>
+  <path d="M 502 260 L 474 260 L 474 178" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowRed)"/>
+  <text x="480" y="206" class="sm" font-weight="700" fill="#dc2626">UNLESS</text>
+  <rect x="502" y="356" width="274" height="52" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="512" y="374" class="sm" text-anchor="start">Pro Enough Audit Rule:</text>
+  <text x="512" y="388" class="sm" text-anchor="start">Most hidden disagreements live in the</text>
+  <text x="512" y="402" class="sm" text-anchor="start">Warrant (step 3) or unstated Rebuttals (step 6).</text>
+</svg>

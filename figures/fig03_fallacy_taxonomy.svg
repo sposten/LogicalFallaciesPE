@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="448" viewBox="0 0 820 448" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="820" height="448" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Field Taxonomy of Logical Fallacies</text>
+  <text x="24" y="48" class="subtitle">Organize fallacies by what actually broke: structure, relevance, hidden assumptions, or evidence.</text>
+  <rect x="260" y="64" width="300" height="32" rx="16" fill="#0f172a"/>
+  <text x="410" y="84" class="hdr" text-anchor="middle">FLAWED ARGUMENT (SPOT THE BREAKDOWN)</text>
+  <line x1="410" y1="96" x2="410" y2="114" stroke="#475569" stroke-width="1.8"/>
+  <line x1="114" y1="114" x2="706" y2="114" stroke="#475569" stroke-width="1.8"/>
+  <line x1="114" y1="114" x2="114" y2="132" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <rect x="24" y="138" width="180" height="236" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="24" y="138" width="180" height="26" rx="6" fill="#2563eb"/>
+  <rect x="24" y="159" width="180" height="5" fill="#2563eb"/>
+  <text x="114" y="155" class="hdr" text-anchor="middle">1. FORMAL &amp; STATS</text>
+  <text x="114" y="180" class="sm" text-anchor="middle" font-weight="700" fill="#2563eb">Form or math fails</text>
+  <line x1="36" y1="189" x2="192" y2="189" stroke="#2563eb" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="36" y="208" class="body" text-anchor="start">- Affirming Consequent</text>
+  <text x="36" y="230" class="body" text-anchor="start">- Denying Antecedent</text>
+  <text x="36" y="252" class="body" text-anchor="start">- Undistributed Middle</text>
+  <text x="36" y="274" class="body" text-anchor="start">- Composition / Division</text>
+  <text x="36" y="296" class="body" text-anchor="start">- Base-Rate Neglect</text>
+  <text x="36" y="318" class="body" text-anchor="start">- Prosecutor's Fallacy</text>
+  <text x="36" y="340" class="body" text-anchor="start">- Simpson's Paradox</text>
+  <line x1="311" y1="114" x2="311" y2="132" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <rect x="221" y="138" width="180" height="236" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="221" y="138" width="180" height="26" rx="6" fill="#dc2626"/>
+  <rect x="221" y="159" width="180" height="5" fill="#dc2626"/>
+  <text x="311" y="155" class="hdr" text-anchor="middle">2. RELEVANCE</text>
+  <text x="311" y="180" class="sm" text-anchor="middle" font-weight="700" fill="#dc2626">Distracts from claim</text>
+  <line x1="233" y1="189" x2="389" y2="189" stroke="#dc2626" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="233" y="208" class="body" text-anchor="start">- Ad Hominem (3 types)</text>
+  <text x="233" y="230" class="body" text-anchor="start">- Poisoning the Well</text>
+  <text x="233" y="252" class="body" text-anchor="start">- Genetic Fallacy</text>
+  <text x="233" y="274" class="body" text-anchor="start">- Strawman</text>
+  <text x="233" y="296" class="body" text-anchor="start">- Red Herring</text>
+  <text x="233" y="318" class="body" text-anchor="start">- Whataboutism</text>
+  <text x="233" y="340" class="body" text-anchor="start">- Appeals to Fear / Pity</text>
+  <line x1="509" y1="114" x2="509" y2="132" stroke="#d97706" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <rect x="419" y="138" width="180" height="236" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="419" y="138" width="180" height="26" rx="6" fill="#d97706"/>
+  <rect x="419" y="159" width="180" height="5" fill="#d97706"/>
+  <text x="509" y="155" class="hdr" text-anchor="middle">3. PRESUMPTION</text>
+  <text x="509" y="180" class="sm" text-anchor="middle" font-weight="700" fill="#d97706">Rigs terms or options</text>
+  <line x1="431" y1="189" x2="587" y2="189" stroke="#d97706" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="431" y="208" class="body" text-anchor="start">- Begging the Question</text>
+  <text x="431" y="230" class="body" text-anchor="start">- False Dilemma</text>
+  <text x="431" y="252" class="body" text-anchor="start">- Loaded Question</text>
+  <text x="431" y="274" class="body" text-anchor="start">- No True Scotsman</text>
+  <text x="431" y="296" class="body" text-anchor="start">- Moving Goalposts</text>
+  <text x="431" y="318" class="body" text-anchor="start">- Equivocation</text>
+  <text x="431" y="340" class="body" text-anchor="start">- Motte-and-Bailey</text>
+  <line x1="706" y1="114" x2="706" y2="132" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+  <rect x="616" y="138" width="180" height="236" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="616" y="138" width="180" height="26" rx="6" fill="#16a34a"/>
+  <rect x="616" y="159" width="180" height="5" fill="#16a34a"/>
+  <text x="706" y="155" class="hdr" text-anchor="middle">4. EVIDENCE &amp; CAUSE</text>
+  <text x="706" y="180" class="sm" text-anchor="middle" font-weight="700" fill="#16a34a">Leaps past the data</text>
+  <line x1="628" y1="189" x2="784" y2="189" stroke="#16a34a" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="628" y="208" class="body" text-anchor="start">- Post Hoc Ergo Propter</text>
+  <text x="628" y="230" class="body" text-anchor="start">- Correlation = Cause</text>
+  <text x="628" y="252" class="body" text-anchor="start">- Slippery Slope</text>
+  <text x="628" y="274" class="body" text-anchor="start">- Hasty Generalization</text>
+  <text x="628" y="296" class="body" text-anchor="start">- Cherry-Picking</text>
+  <text x="628" y="318" class="body" text-anchor="start">- Appeal to Ignorance</text>
+  <text x="628" y="340" class="body" text-anchor="start">- False Authority / Crowd</text>
+  <rect x="24" y="390" width="772" height="42" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="410" y="408" class="lbl" text-anchor="middle">Guardrail: The Fallacy Fallacy</text>
+  <text x="410" y="423" class="sm" text-anchor="middle">Spotting a fallacy proves the argument is defective — NOT that the conclusion is automatically false. Ask for better evidence instead.</text>
+</svg>

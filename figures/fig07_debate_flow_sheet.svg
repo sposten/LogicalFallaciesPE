@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="445" viewBox="0 0 820 445" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="820" height="445" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Debate Flow Sheet: Maplewood $120M BRT vs. Route 14 Highway Expansion</text>
+  <text x="24" y="48" class="subtitle">Track each argument horizontally across speeches so dropped points, refutations, and final weighing stay visible.</text>
+  <rect x="24" y="66" width="184" height="28" rx="5" fill="#2563eb"/>
+  <text x="116.0" y="84" class="hdr" text-anchor="middle">1. AFFIRMATIVE (BRT)</text>
+  <rect x="220" y="66" width="184" height="28" rx="5" fill="#d97706"/>
+  <text x="312.0" y="84" class="hdr" text-anchor="middle">2. NEGATIVE (HWY)</text>
+  <rect x="416" y="66" width="184" height="28" rx="5" fill="#16a34a"/>
+  <text x="508.0" y="84" class="hdr" text-anchor="middle">3. AFF REBUILD</text>
+  <rect x="612" y="66" width="184" height="28" rx="5" fill="#0f172a"/>
+  <text x="704.0" y="84" class="hdr" text-anchor="middle">4. IMPACT WEIGHING</text>
+  <rect x="24" y="104" width="184" height="102" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="32" y="122" class="lbl" text-anchor="start" fill="#2563eb">Contention A: Commuters</text>
+  <text x="32" y="138.0" class="sm" text-anchor="start">- 42,000 daily corridor trips</text>
+  <text x="32" y="152.5" class="sm" text-anchor="start">- Dedicated BRT cuts peak</text>
+  <text x="32" y="167.0" class="sm" text-anchor="start">  commute 28% (19 min saved)</text>
+  <text x="32" y="181.5" class="sm" text-anchor="start">- Zero homes demolished</text>
+  <line x1="209" y1="155.0" x2="218" y2="155.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="220" y="104" width="184" height="102" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="228" y="122" class="lbl" text-anchor="start" fill="#d97706">Turn / Mitigation:</text>
+  <text x="228" y="138.0" class="sm" text-anchor="start">- Buses miss 18% freight</text>
+  <text x="228" y="152.5" class="sm" text-anchor="start">  truck traffic on Route 14</text>
+  <text x="228" y="167.0" class="sm" text-anchor="start">- Winter cold may cut</text>
+  <text x="228" y="181.5" class="sm" text-anchor="start">  projected ridership</text>
+  <line x1="405" y1="155.0" x2="414" y2="155.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="416" y="104" width="184" height="102" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="424" y="122" class="lbl" text-anchor="start" fill="#16a34a">Rebuilt + Empirical:</text>
+  <text x="424" y="138.0" class="sm" text-anchor="start">- Induced demand fills new</text>
+  <text x="424" y="152.5" class="sm" text-anchor="start">  lanes in 5-7 yrs (no gain)</text>
+  <text x="424" y="167.0" class="sm" text-anchor="start">- Heated stations + signal</text>
+  <text x="424" y="181.5" class="sm" text-anchor="start">  priority keep winter flow</text>
+  <line x1="601" y1="155.0" x2="610" y2="155.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="612" y="104" width="184" height="102" rx="5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="620" y="122" class="lbl" text-anchor="start" fill="#0f172a">Magnitude &amp; Scope:</text>
+  <text x="620" y="138.0" class="sm" text-anchor="start">BRT wins daily person-</text>
+  <text x="620" y="152.5" class="sm" text-anchor="start">throughput (score 9 vs 5)</text>
+  <text x="620" y="167.0" class="sm" text-anchor="start">and neighborhood preservation</text>
+  <text x="620" y="181.5" class="sm" text-anchor="start">(score 8 vs 4).</text>
+  <rect x="24" y="216" width="184" height="102" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="32" y="234" class="lbl" text-anchor="start" fill="#2563eb">Contention B: Budget</text>
+  <text x="32" y="250.0" class="sm" text-anchor="start">- Both plans cost $120M</text>
+  <text x="32" y="264.5" class="sm" text-anchor="start">  upfront capital grant</text>
+  <text x="32" y="279.0" class="sm" text-anchor="start">- BRT launches in 3 yrs</text>
+  <text x="32" y="293.5" class="sm" text-anchor="start">  vs. 6 yrs for widening</text>
+  <line x1="209" y1="267.0" x2="218" y2="267.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="220" y="216" width="184" height="102" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="228" y="234" class="lbl" text-anchor="start" fill="#d97706">Counter-Contention:</text>
+  <text x="228" y="250.0" class="sm" text-anchor="start">- BRT adds $11M/yr city</text>
+  <text x="228" y="264.5" class="sm" text-anchor="start">  operating subsidy</text>
+  <text x="228" y="279.0" class="sm" text-anchor="start">- Route 14 resurfacing</text>
+  <text x="228" y="293.5" class="sm" text-anchor="start">  costs only $2.5M/yr</text>
+  <line x1="405" y1="267.0" x2="414" y2="267.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="416" y="216" width="184" height="102" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="424" y="234" class="lbl" text-anchor="start" fill="#16a34a">Concede + Weigh:</text>
+  <text x="424" y="250.0" class="sm" text-anchor="start">- Concede higher OpEx</text>
+  <text x="424" y="264.5" class="sm" text-anchor="start">- Farebox recovers ~35%</text>
+  <text x="424" y="279.0" class="sm" text-anchor="start">- Net ~$7.2M/yr buys 2x</text>
+  <text x="424" y="293.5" class="sm" text-anchor="start">  person-capacity &amp; speed</text>
+  <line x1="601" y1="267.0" x2="610" y2="267.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="612" y="216" width="184" height="102" rx="5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="620" y="234" class="lbl" text-anchor="start" fill="#0f172a">Sustainability Trade-off:</text>
+  <text x="620" y="250.0" class="sm" text-anchor="start">Negative wins 10-yr OpEx</text>
+  <text x="620" y="264.5" class="sm" text-anchor="start">(score 8 vs 5). Council must</text>
+  <text x="620" y="279.0" class="sm" text-anchor="start">weigh $7.2M/yr vs. recurring</text>
+  <text x="620" y="293.5" class="sm" text-anchor="start">congestion losses.</text>
+  <rect x="24" y="328" width="184" height="98" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="32" y="346" class="lbl" text-anchor="start" fill="#2563eb">Contention C: Freight</text>
+  <text x="32" y="362.0" class="sm" text-anchor="start">- Not primary BRT goal</text>
+  <text x="32" y="376.5" class="sm" text-anchor="start">- Suggests off-peak truck</text>
+  <text x="32" y="391.0" class="sm" text-anchor="start">  windows + ramp metering</text>
+  <line x1="209" y1="377.0" x2="218" y2="377.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="220" y="328" width="184" height="98" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="228" y="346" class="lbl" text-anchor="start" fill="#d97706">Primary Advantage:</text>
+  <text x="228" y="362.0" class="sm" text-anchor="start">- 6,800 regional freight</text>
+  <text x="228" y="376.5" class="sm" text-anchor="start">  trucks/day use Route 14</text>
+  <text x="228" y="391.0" class="sm" text-anchor="start">- Widening saves $14M/yr</text>
+  <text x="228" y="405.5" class="sm" text-anchor="start">  in regional logistics delay</text>
+  <line x1="405" y1="377.0" x2="414" y2="377.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="416" y="328" width="184" height="98" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="424" y="346" class="lbl" text-anchor="start" fill="#16a34a">Hybrid Compromise:</text>
+  <text x="424" y="362.0" class="sm" text-anchor="start">- Keep $105M BRT core +</text>
+  <text x="424" y="376.5" class="sm" text-anchor="start">  $15M freight ramp/merge</text>
+  <text x="424" y="391.0" class="sm" text-anchor="start">  fixes at Exit 9 bottleneck</text>
+  <line x1="601" y1="377.0" x2="610" y2="377.0" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="612" y="328" width="184" height="98" rx="5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="620" y="346" class="lbl" text-anchor="start" fill="#0f172a">Judge Decision Rule:</text>
+  <text x="620" y="362.0" class="sm" text-anchor="start">Commuter goal -&gt; BRT (7.55)</text>
+  <text x="620" y="376.5" class="sm" text-anchor="start">Freight+OpEx -&gt; Hwy (7.25)</text>
+  <text x="620" y="391.0" class="sm" text-anchor="start">Hybrid solves bottleneck</text>
+  <text x="620" y="405.5" class="sm" text-anchor="start">without 6-yr demolition.</text>
+</svg>
